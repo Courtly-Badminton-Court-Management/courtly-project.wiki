@@ -1000,7 +1000,7 @@ None
 
 ```json
 {
-  "status": "ok"
+  "booking_id" : "BK-01D82793F7"
 }
 ```
 
